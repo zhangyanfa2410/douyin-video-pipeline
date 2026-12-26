@@ -1,0 +1,37 @@
+{
+  "title": "vertical-demo-reel",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "clips": [
+    {
+      "source": "assets/intro.mp4",
+      "start_sec": 0.0,
+      "end_sec": 4.5,
+      "fit_mode": "cover"
+    },
+    {
+      "source": "assets/demo_feature.mp4",
+      "start_sec": 1.0,
+      "end_sec": 8.0,
+      "fit_mode": "contain"
+    }
+  ],
+  "voiceover": "assets/narration.wav",
+  "bgm": "assets/royalty_free_bgm.mp3",
+  "bgm_volume": 0.15,
+  "subtitles": [
+    {
+      "start_sec": 0.2,
+      "end_sec": 3.8,
+      "text": "Automate your vertical short-video workflow with Python and FFmpeg."
+    },
+    {
+      "start_sec": 4.0,
+      "end_sec": 7.6,
+      "text": "支持中英文混排自动换行与 9:16 竖屏字幕对齐。"
+    }
+  ]
+}
