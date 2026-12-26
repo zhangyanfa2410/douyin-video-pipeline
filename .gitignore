@@ -1,0 +1,27 @@
+# Strict isolation: prevent any credentials, cookies, or personal data from entering OpenHands / Git
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*secret*
+*token*
+*cookie*
+*credential*
+*password*
+
+# Local runtime & media artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+output/
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.tmp
+.DS_Store
+Thumbs.db
